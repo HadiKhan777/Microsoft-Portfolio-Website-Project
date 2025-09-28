@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Your Name</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Abdul Hadi Khan</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+    </nav>
+
+   <!-- Hero Section -->
+<section id="hero" class="hero">
+    <div class="hero-content">
+        <h1 id="heroName">Hi, I'm Abdul Hadi Khan</h1>
+        <p id="heroTagline">Aspiring Web Developer | Designer | Creator </p>
+        <button id="themeToggle">Toggle Theme</button>
+    </div>
+</section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-cards">
+            <div class="card">
+                <img src="AAA.jpg" alt="Project 1" />
+                <h3>Quiz Application</h3>
+                <p>A quiz application is an interactive platform designed to create, conduct, and evaluate quizzes for learning, entertainment, or assessment purposes. It allows users to answer a variety of question types such as multiple choice, true/false, fill-in-the-blank, or short answers. Quiz apps often include timers, score tracking, instant feedback, and result summaries to enhance the user experience. They can be used by students for exam preparation, educators for testing knowledge, or companies for training and evaluations. With features like question pooling, difficulty levels, and progress reports, a quiz application makes learning engaging, helps measure understanding, and promotes knowledge retention in a fun and structured way.</p>
+            </div>
+            <div class="card">
+                <img src="SSS.jpg" alt="Project 2" />
+                <h3>Task Manager</h3>
+                <p>A task manager application is a comprehensive productivity tool designed to help users plan, organize, and monitor tasks across different projects or areas of life. Unlike a basic to-do list, it often includes advanced features like task categorization, priority levels, deadlines, progress tracking, reminders, and collaboration options. Users can break larger goals into smaller subtasks, assign responsibilities, and visualize their workflow more effectively. Whether for personal use, academic planning, or team-based projects, a task manager application enhances efficiency by keeping all tasks structured and accessible. It reduces the chances of missing deadlines, improves time management, and promotes a clearer sense of direction.</p>
+            </div>
+            <div class="card">
+                <img src="XXX.jpg" alt="Project 3" />
+                <h3>To-Do-List Application</h3>
+                <p>A to-do list application is a simple yet powerful tool that helps users organize their tasks and manage their time more efficiently. It allows individuals to create, edit, prioritize, and track tasks in one convenient place. Users can categorize their activities, set deadlines or reminders, and check off completed items to stay motivated and productive. Whether used for daily chores, academic assignments, or work projects, a to-do list app provides structure and clarity, reducing stress and improving focus. Its user-friendly interface makes it easier to break down responsibilities into manageable steps and ensures nothing important is forgotten.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Abdul Hadi Khan. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
